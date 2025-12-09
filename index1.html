@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS examples - Class, ID, Inline, Internal, External</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body{
+            background-color: #233423;
+        }
+        h2{ 
+            background-color:darkcyan ;}
+      #intro{
+     background-color: lightgoldenrodyellow;
+        }
+        .highlight{
+            background-color: blueviolet;
+            color: rgb(85, 255, 0);
+            padding: 6px 10px;
+            border-radius: 6px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1 style="color: pink;text-align: center;">
+        Inline CSS example
+    </h1>
+    <h2>Internal & External CSS examples</h2>
+<p id="intro"> This paragraph uses an <strong>ID selector</strong>
+    from internal CSS.
+</p>
+<p class="highlight">
+    This paragraph uses an <strong>ID selector</strong>
+    from internal CSS.
+</p>
+<div class="external-demo">
+    This box is styled from the <strong>External CSS file</strong>
+</div>
+</body>
+</html>
